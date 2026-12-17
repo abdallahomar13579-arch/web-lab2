@@ -23,4 +23,15 @@ body {
   font-size: 40px;
   vertical-align: top;
 }
+.box:hover {
+  cursor: pointer;
+  background-color: yellow;
+  color: goldenrod;
+}
 
+.box:last-child {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  margin-right: 0;
+}
